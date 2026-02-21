@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ArogyaMitra AI</title>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+  <h1>ArogyaMitra AI Coach</h1>
+  <h3>AI Powered Fitness Planner</h3>
+
+  <p><b>Goal:</b> Weight Loss</p>
+  <p><b>Time:</b> 30 min/day</p>
+
+  <h3>7-Day Workout Plan</h3>
+  <ul>
+    <li>Day 1: Cardio + Squats</li>
+    <li>Day 2: Yoga + Stretching</li>
+    <li>Day 3: HIIT Workout</li>
+    <li>Day 4: Rest</li>
+    <li>Day 5: Core Training</li>
+    <li>Day 6: Full Body Workout</li>
+    <li>Day 7: Recovery Yoga</li>
+  </ul>
+
+  <p style="color: green;"><b>Powered by AI Recommendations</b></p>
+</body>
+</html>
